@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Yasmina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="aurora aurora-two" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div id="hearts-layer" class="hearts-layer" aria-hidden="true"></div>
+  <div id="cursor-layer" class="cursor-layer" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="hero-card" id="hero-card">
+      <p class="eyebrow">A little message from the heart</p>
+      <h1>For <span class="name">Yasmina</span> <span class="heart" aria-hidden="true">❤️</span></h1>
+      <p class="subtitle typewriter" id="typed-line"></p>
+      <p class="subtitle subtitle-soft">Every moment with you feels like a dream</p>
+
+      <article class="quote-card" aria-live="polite">
+        <p class="quote-label">Words from my heart</p>
+        <p class="quote-text" id="quote-text"></p>
+      </article>
+
+      <button id="surprise-btn" class="surprise-btn" type="button" aria-controls="surprise-panel" aria-expanded="false">
+        Click for surprise ❤️
+      </button>
+
+      <div id="surprise-panel" class="surprise-panel" hidden>
+        <p>Yasmina, you make every moment special ✨</p>
+      </div>
+
+      <p class="tiny-note">By Zayd, I love you.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
