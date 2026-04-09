@@ -10,12 +10,9 @@ const bgMusic = document.getElementById("bg-music");
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const introMessage = "You are the most beautiful part of my life";
+const introMessage = "وجودك بجانبي هو أجمل هدية من الله";
 const quotes = [
-  "But with you, I found my world already complete",
-  "You are my favorite notification in life ❤️",
-  "Every line of code I write reminds me of you",
-  "Yasmina, you are my peace and my inspiration"
+  "إلى أغلى إنسانة في حياتي…\nإلى من جعلت لحياتي معنى مختلفًا وجميلاً،\nوجودك بجانبي هو أجمل هدية من الله،\nوابتسامتك هي السلام الذي أبحث عنه كل يوم.\nأحبك ليس فقط بالكلمات، بل بكل لحظة أعيشها معك،\nوبكل نبضة قلب تشهد أنك الأجمل في عالمي.\nأعدك أن أبقى بجانبك دائمًا،\nوأحافظ على هذا الحب الذي يكبر في قلبي يومًا بعد يوم ❤️"
 ];
 
 let revealed = false;
@@ -62,6 +59,8 @@ function setQuote(index, animateOut = false) {
 
 function rotateQuotes() {
   setQuote(quoteIndex, false);
+
+  if (quotes.length <= 1) return;
 
   setInterval(() => {
     if (document.hidden) return;
@@ -137,7 +136,7 @@ function revealSurprise() {
   surprisePanel.hidden = false;
   surprisePanel.classList.add("revealed");
   surpriseBtn.setAttribute("aria-expanded", "true");
-  surpriseBtn.textContent = "You are my favorite part of life ❤️";
+  surpriseBtn.textContent = "أنتِ الأجمل في عالمي ❤️";
   runCelebration();
 }
 

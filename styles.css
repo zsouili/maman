@@ -25,7 +25,7 @@ body {
 }
 
 body {
-  font-family: "Manrope", sans-serif;
+  font-family: "Cairo", "Manrope", sans-serif;
   color: var(--text-main);
   background:
     radial-gradient(circle at 11% 12%, rgba(242, 205, 168, 0.1), transparent 28%),
@@ -163,6 +163,7 @@ h1 {
   color: var(--text-muted);
   font-size: clamp(1rem, 2.2vw, 1.2rem);
   min-height: 1.6em;
+  line-height: 1.75;
 }
 
 .subtitle-soft {
@@ -194,8 +195,11 @@ h1 {
 .quote-text {
   margin: 0.5rem 0 0;
   font-size: clamp(0.97rem, 2.05vw, 1.12rem);
-  min-height: 2.7em;
+  min-height: 11.8em;
   color: #fbeee2;
+  white-space: pre-line;
+  line-height: 2;
+  text-align: center;
   opacity: 0;
   transform: translateY(10px);
 }
