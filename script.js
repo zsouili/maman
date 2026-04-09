@@ -6,6 +6,7 @@ const quoteText = document.getElementById("quote-text");
 const typedLine = document.getElementById("typed-line");
 const heroCard = document.getElementById("hero-card");
 const auroras = document.querySelectorAll(".aurora");
+const bgMusic = document.getElementById("bg-music");
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -192,6 +193,28 @@ function initInteractionBursts() {
   });
 }
 
+function initMusicControls() {
+  if (!bgMusic) return;
+
+  bgMusic.volume = 0.42;
+
+  const ensureMusicPlaying = async () => {
+    if (document.hidden || !bgMusic.paused) return;
+    try {
+      await bgMusic.play();
+    } catch {
+      // Some browsers block autoplay until user interaction.
+    }
+  };
+
+  ensureMusicPlaying();
+  window.addEventListener("pointerdown", ensureMusicPlaying);
+  window.addEventListener("keydown", ensureMusicPlaying);
+  window.addEventListener("touchstart", ensureMusicPlaying, { passive: true });
+  document.addEventListener("visibilitychange", ensureMusicPlaying);
+  bgMusic.addEventListener("pause", ensureMusicPlaying);
+}
+
 function init() {
   typewriter(typedLine, introMessage, reduceMotion ? 1 : 40);
   rotateQuotes();
@@ -199,6 +222,7 @@ function init() {
   initCursorTrail();
   initParallax();
   initInteractionBursts();
+  initMusicControls();
   surpriseBtn.addEventListener("click", revealSurprise);
 }
 
