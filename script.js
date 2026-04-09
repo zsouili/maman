@@ -12,7 +12,6 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
 const introMessage = "You are the most beautiful part of my life";
 const quotes = [
-  "As engineers, we were going to be in a position to change the world",
   "But with you, I found my world already complete",
   "You are my favorite notification in life ❤️",
   "Every line of code I write reminds me of you",
